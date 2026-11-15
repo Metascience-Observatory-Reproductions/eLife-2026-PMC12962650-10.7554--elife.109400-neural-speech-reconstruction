@@ -1,0 +1,4 @@
+fig2,3,S3: 0 matching windows
+fig4: 0 matching windows
+figS4: 240 matching windows in columns ['AA', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z'], first rows [4]..[18]
+figS5: 0 matching windows
