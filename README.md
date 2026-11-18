@@ -11,6 +11,10 @@
 
 Jiawei Li, Chunxu Guo, Chao Zhang, Edward F Chang, Yuanning Li. "High-fidelity neural speech reconstruction through an efficient acoustic-linguistic dual-pathway framework". *eLife* 14, RP109400 (2026). DOI: [10.7554/eLife.109400](https://doi.org/10.7554/eLife.109400). Europe PMC: [PMC12962650](https://europepmc.org/article/PMC/PMC12962650).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table or Dataset
 
 Sheet `figS4` of the paper's `elife-109400-data1.xlsx` ("Source data 1. The statistical source data for all figures and supplementary figures.") has three stacked 60-row blocks (`melspec r2`, `WER`, `PER`) of 27 columns: Participant1-9 under "25%training data", "50%training data" and "75%training data". Rows 4-63 hold the R² values; the paper does not say what the 60 rows are. The sheet name matches "Fig. S4" in the authors' response (article XML), which describes the same ablation.
@@ -208,7 +212,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "This work is supported by the National Natural Science Foundation of China (32371154, YL), the National Science and Technology Major Project of China (2025ZD0217000, YL), Shanghai Rising-Star Program (24QA2705500, YL), and the Lin Gang Laboratory (LG-GG-202402–06 and LGL-1987–18, YL)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
